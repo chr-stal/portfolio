@@ -42,8 +42,8 @@ const PROJECTS = [
     name: 'Resume Tailor',
     description: 'LLM agent that customizes resumes to job descriptions via a four-stage, checkpointed pipeline (review → approve → apply → build) with human-in-the-loop approval gates. Structured-output prompt anchors all edits to verbatim source substrings, preventing hallucinated experience.',
     tech: ['Python', 'Anthropic API', 'Prompt Engineering', 'Agent Orchestration'],
-    liveUrl: '#',
-    codeUrl: 'https://github.com/chr-stal',
+    liveUrl: 'https://resume-tailor-demo.fly.dev/',
+    codeUrl: 'https://github.com/chr-stal/resume-tailor',
     color: '#fde8f0',
   },
   // {
@@ -425,7 +425,7 @@ function Projects() {
                 ))}
               </div>
               <div className="project-actions">
-                <a href={p.liveUrl} className="btn btn-small btn-primary">Details ↗</a>
+                <a href={p.liveUrl} className="btn btn-small btn-primary">Demo ↗</a>
                 <a href={p.codeUrl} className="btn btn-small btn-outline">Code &lt;/&gt;</a>
               </div>
             </div>
